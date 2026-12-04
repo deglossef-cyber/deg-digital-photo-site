@@ -1,28 +1,18 @@
-DEG DIGITAL PHOTO — SITE WEB DE DÉPART
+DEG DIGITAL PHOTO – SITE WEB
 
-Fichiers :
-- index.html : contenu du site
-- styles.css : mise en page adaptée aux téléphones et ordinateurs
-- script.js : menu mobile et formulaire WhatsApp
+CONTENU
+- index.html : page principale
+- styles.css : mise en forme responsive
+- script.js : formulaire de demande via WhatsApp
+- assets/ : deux logos et deux démonstrations audio
 
-Coordonnées :
-WhatsApp : +237 657 937 224
-E-mail : deglossef@gmail.com
+MISE EN LIGNE SUR GITHUB PAGES
+1. Décompressez ce ZIP.
+2. Dans votre dépôt GitHub, téléversez/remplacez index.html, styles.css et script.js.
+3. Téléversez également le dossier assets avec ses quatre fichiers.
+4. Validez (Commit changes), puis ouvrez votre adresse GitHub Pages.
 
-Tarifs :
-Photo Standard : 1 000 FCFA
-Photo Premium : 1 500 FCFA
-Chanson personnalisée : 2 500 FCFA
-Publicité audio : 5 000 FCFA par minute
-Autres créations : sur devis
-
-Publication possible avec un hébergeur statique proposant une offre gratuite, par exemple Netlify :
-1. Créer un nouveau dépôt GitHub nommé deg-digital-photo-site.
-2. Ajouter ces fichiers à la racine du dépôt.
-3. Sur Netlify, choisir l'import d'un projet depuis GitHub.
-4. Autoriser l'accès au dépôt et le sélectionner.
-5. Garder le répertoire de publication à la racine et aucune commande de build.
-6. Déployer. Une adresse en sous-domaine netlify.app sera attribuée si l'offre et ses conditions le permettent.
-
-LIMITES :
-Cette version est un site vitrine statique. Le formulaire prépare un message WhatsApp mais n'enregistre pas les commandes dans une base de données. Il n'y a pas encore d'espace client, d'administration, de stockage de fichiers ni de paiement en ligne. Ces fonctions nécessitent un développement supplémentaire. Vérifier les quotas et conditions de l'hébergeur avant publication.
+IMPORTANT
+Cette version est un site statique. Le formulaire ouvre WhatsApp avec un message prérempli ; il ne stocke pas automatiquement les commandes.
+Il n'y a pas encore de tableau de bord administrateur, de base de données ni de paiement en ligne intégré.
+Les montants et coordonnées affichés doivent être vérifiés avant diffusion publique.

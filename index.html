@@ -1,28 +1,64 @@
 <!doctype html>
-<html lang="fr"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="DEG DIGITAL PHOTO – Création & Innovation">
-<meta name="theme-color" content="#101b35">
-<title>DEG DIGITAL PHOTO – Création & Innovation</title><link rel="stylesheet" href="styles.css">
-</head><body>
-<header><a class="brand" href="#home"><b>DEG</b><span><strong>DEG DIGITAL PHOTO</strong><small>CRÉATION & INNOVATION</small></span></a>
-<button id="menu" aria-label="Menu">☰</button><nav id="nav"><a href="#home">Accueil</a><a href="#services">Services</a><a href="#prices">Tarifs</a><a href="#order">Commander</a><a href="#contact">Contact</a></nav></header>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071a32">
+  <meta name="description" content="DEG DIGITAL PHOTO – Création & Innovation. Photos IA, retouches, créations graphiques, publicités audio et chansons personnalisées.">
+  <title>DEG DIGITAL PHOTO – Création & Innovation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#accueil"><img src="assets/logo-principal.webp" alt="Logo DEG Digital Photo"><span>DEG DIGITAL PHOTO<small>CRÉATION & INNOVATION</small></span></a>
+  <nav><a href="#services">Services</a><a href="#realisations">Démonstrations</a><a href="#commande">Commander</a></nav>
+</header>
 <main>
-<section class="hero" id="home"><div><p class="eyebrow">VOTRE IDÉE. NOTRE CRÉATIVITÉ.</p><h1>Donnez vie à vos idées avec <em>DEG DIGITAL PHOTO</em></h1><p class="lead">Photos personnalisées par IA, chansons sur mesure, publicités audio et créations graphiques : nous transformons vos idées en réalisations originales.</p><a class="btn gold" href="#order">Passer une commande</a> <a class="btn outline" href="https://wa.me/237657937224">Nous contacter</a><p class="slogan">« Tu donnes ton idée, nous nous chargeons du reste ! »</p></div><div class="art"><div class="artbox"><span>✦</span><b>IMAGINE.</b><b class="goldtext">CRÉE.</b><b>INSPIRE.</b><small>DEG DIGITAL PHOTO</small></div></div></section>
-<section class="section" id="services"><div class="heading"><p class="eyebrow">CE QUE NOUS FAISONS</p><h2>Nos services</h2><p>Des créations adaptées à vos besoins, vos événements et votre identité.</p></div><div class="cards">
-<article><i>✧</i><h3>Photos IA & retouches</h3><p>Portraits personnalisés, retouches et visuels créatifs.</p></article>
-<article><i>♫</i><h3>Chansons personnalisées</h3><p>Une chanson conçue autour de votre histoire ou de votre événement.</p></article>
-<article><i>◖</i><h3>Publicités audio</h3><p>Des annonces audio pour présenter votre activité ou vos produits.</p></article>
-<article><i>▧</i><h3>Flyers, affiches & logos</h3><p>Des créations graphiques pour valoriser votre marque.</p></article>
-<article><i>◎</i><h3>Avatars & vidéos IA</h3><p>Des contenus créatifs et personnalisés pour vos projets.</p></article>
-<article><i>✦</i><h3>Créations sur mesure</h3><p>Une autre idée ? Présentez-nous votre projet.</p></article></div></section>
-<section class="prices" id="prices"><div class="heading"><p class="eyebrow">DES PRIX CLAIRS</p><h2>Nos tarifs de départ</h2><p>Les demandes particulières peuvent faire l'objet d'un devis.</p></div><div class="pricegrid">
-<article><small>PHOTO IA</small><h3>Standard</h3><strong>1 000 <small>FCFA</small></strong><p>Création ou retouche photo.</p><a class="btn dark" href="#order">Choisir</a></article>
-<article class="featured"><small>PHOTO IA</small><h3>Premium</h3><strong>1 500 <small>FCFA</small></strong><p>Finition premium personnalisée.</p><a class="btn gold" href="#order">Choisir</a></article>
-<article><small>MUSIQUE</small><h3>Chanson personnalisée</h3><strong>2 500 <small>FCFA</small></strong><p>Paroles et musique personnalisées.</p><a class="btn dark" href="#order">Choisir</a></article>
-<article><small>PUBLICITÉ AUDIO</small><h3>Par minute</h3><strong>5 000 <small>FCFA</small></strong><p>Création de publicité audio.</p><a class="btn dark" href="#order">Choisir</a></article></div><p class="note">Flyers, affiches, logos, avatars, vidéos et autres projets : <b>sur devis</b>.</p></section>
-<section class="section" id="order"><div class="heading"><p class="eyebrow">PARLONS DE VOTRE PROJET</p><h2>Faire une demande</h2><p>Remplissez le formulaire : votre demande sera préparée dans WhatsApp.</p></div>
-<form id="orderform"><label>Votre nom<input name="name" required placeholder="Nom et prénom"></label><label>Adresse e-mail<input name="email" type="email" placeholder="exemple@email.com"></label><label>Service souhaité<select name="service" required><option value="">Sélectionner</option><option>Photo IA – Standard (1 000 FCFA)</option><option>Photo IA – Premium (1 500 FCFA)</option><option>Chanson personnalisée (2 500 FCFA)</option><option>Publicité audio (5 000 FCFA / minute)</option><option>Flyer, affiche ou logo – sur devis</option><option>Avatar, vidéo IA ou autre – sur devis</option></select></label><label>Décrivez votre idée<textarea name="details" rows="5" required placeholder="Expliquez votre projet..."></textarea></label><button class="btn gold" type="submit">Continuer sur WhatsApp</button><p class="note">Aucun paiement n'est effectué sur ce site. Le prix final sera confirmé avec vous.</p><p id="status" role="status"></p></form></section>
-<section class="contact" id="contact"><div><p class="eyebrow">RESTONS EN CONTACT</p><h2>Votre prochaine idée commence ici.</h2><p>Pour une question, une commande ou un devis.</p></div><a class="btn gold" href="https://wa.me/237657937224">WhatsApp : +237 657 937 224</a></section>
-</main><footer><a class="brand" href="#home"><b>DEG</b><span><strong>DEG DIGITAL PHOTO</strong><small>CRÉATION & INNOVATION</small></span></a><p>© <span id="year"></span> DEG DIGITAL PHOTO</p><a href="mailto:deglossef@gmail.com">deglossef@gmail.com</a></footer>
-<script src="script.js"></script></body></html>
+  <section class="hero" id="accueil">
+    <div class="hero-copy">
+      <p class="eyebrow">CRÉATIVITÉ • QUALITÉ • INNOVATION</p>
+      <h1>Donnez vie à vos idées.</h1>
+      <p class="lead">Photos IA, créations graphiques, publicités audio et chansons personnalisées.</p>
+      <p>Tu donnes ton idée, nous nous chargeons du reste !</p>
+      <a class="cta" href="#commande">Passer une commande</a>
+    </div>
+    <img class="hero-logo" src="assets/logo-principal.webp" alt="Emblème principal DEG Digital Photo">
+  </section>
+
+  <section class="section" id="services">
+    <p class="eyebrow">NOS PRESTATIONS</p><h2>Des créations adaptées à vos idées</h2>
+    <div class="cards">
+      <article><h3>Photos IA & retouches</h3><p>Créations personnalisées et retouches photo.</p><strong>1 000 FCFA standard · 1 500 FCFA premium</strong></article>
+      <article><h3>Créations graphiques</h3><p>Flyers, logos, affiches et visuels publicitaires.</p><strong>Sur devis</strong></article>
+      <article><h3>Publicités audio</h3><p>Une présentation audio pour votre activité ou événement.</p><strong>5 000 FCFA / minute</strong></article>
+      <article><h3>Chansons personnalisées</h3><p>Paroles et musique adaptées à votre occasion.</p><strong>2 500 FCFA / chanson</strong></article>
+      <article><h3>Pack Anniversaire</h3><p>Une création pour rendre votre célébration spéciale.</p><strong>3 000 FCFA</strong></article>
+      <article><h3>Pack VIP</h3><p>Une formule personnalisée pour vos moments importants.</p><strong>4 000 FCFA</strong></article>
+    </div>
+  </section>
+
+  <section class="section demos" id="realisations">
+    <p class="eyebrow">ÉCOUTER NOS EXEMPLES</p><h2>Démonstrations audio</h2>
+    <div class="audio-grid">
+      <article class="audio-card"><div class="audio-mark">♫</div><h3>Publicité audio</h3><p>Exemple de voix publicitaire.</p><audio controls preload="metadata" src="assets/publicite-audio.mp3">Votre navigateur ne prend pas en charge la lecture audio.</audio></article>
+      <article class="audio-card"><div class="audio-mark">♪</div><h3>Chanson personnalisée</h3><p>« Collé à Toi, Nepitilem »</p><audio controls preload="metadata" src="assets/chanson-demo.mp3">Votre navigateur ne prend pas en charge la lecture audio.</audio></article>
+    </div>
+    <div class="secondary-logo"><img src="assets/logo-secondaire.webp" alt="Logo secondaire DEG Digital Photo"><p>Identité visuelle DEG DIGITAL PHOTO</p></div>
+  </section>
+
+  <section class="section order" id="commande">
+    <p class="eyebrow">VOTRE PROJET COMMENCE ICI</p><h2>Demander une création</h2>
+    <p>Décrivez votre besoin. Votre message sera préparé dans WhatsApp pour être envoyé à notre équipe.</p>
+    <form id="orderForm">
+      <label>Votre nom<input id="customer" required placeholder="Nom et prénom"></label>
+      <label>Service souhaité<select id="service"><option>Photos IA & retouches</option><option>Créations graphiques</option><option>Publicité audio</option><option>Chanson personnalisée</option><option>Pack Anniversaire</option><option>Pack VIP</option></select></label>
+      <label>Quantité<input id="quantity" type="number" min="1" value="1" required></label>
+      <label>Précisions<textarea id="details" rows="4" placeholder="Expliquez votre idée..."></textarea></label>
+      <button class="cta" type="submit">Continuer sur WhatsApp</button>
+    </form>
+    <p class="contact">WhatsApp : <a href="https://wa.me/237657937224">+237 657 937 224</a> · Email : <a href="mailto:deglossef@gmail.com">deglossef@gmail.com</a></p>
+  </section>
+</main>
+<footer><img src="assets/logo-secondaire.webp" alt=""><p>© <span id="year"></span> DEG DIGITAL PHOTO – CRÉATION & INNOVATION</p><small>Tu donnes ton idée, nous nous chargeons du reste !</small></footer>
+<script src="script.js"></script>
+</body></html>

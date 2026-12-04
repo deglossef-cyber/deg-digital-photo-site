@@ -1,1 +1,10 @@
-const menu=document.getElementById('menu'),nav=document.getElementById('nav');menu.addEventListener('click',()=>nav.classList.toggle('open'));nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));document.getElementById('year').textContent=new Date().getFullYear();document.getElementById('orderform').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.currentTarget);const name=String(f.get('name')||'').trim(),email=String(f.get('email')||'').trim(),service=String(f.get('service')||'').trim(),details=String(f.get('details')||'').trim();if(!name||!service||!details){document.getElementById('status').textContent='Merci de remplir les champs obligatoires.';return;}const message=['Bonjour DEG DIGITAL PHOTO, je souhaite passer une commande.','',`Nom : ${name}`,email?`E-mail : ${email}`:'',`Service : ${service}`,`Détails : ${details}`].filter(Boolean).join('\n');window.open('https://wa.me/237657937224?text='+encodeURIComponent(message),'_blank','noopener');document.getElementById('status').textContent='WhatsApp va s’ouvrir avec votre demande préremplie.';});
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("orderForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  const name=document.getElementById("customer").value.trim();
+  const service=document.getElementById("service").value;
+  const quantity=document.getElementById("quantity").value;
+  const details=document.getElementById("details").value.trim();
+  const message=`Bonjour DEG DIGITAL PHOTO !\nNom : ${name}\nService : ${service}\nQuantité : ${quantity}\nPrécisions : ${details || "Aucune précision pour le moment."}`;
+  window.open("https://wa.me/237657937224?text="+encodeURIComponent(message),"_blank");
+});
